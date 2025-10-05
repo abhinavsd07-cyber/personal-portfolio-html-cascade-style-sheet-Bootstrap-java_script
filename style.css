@@ -1,0 +1,525 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+.navbar-nav li a {
+  color: black;
+  font-size: 1.1rem;
+  font-weight: 400;
+  scroll-behavior: smooth;
+}
+
+.navbar-nav li a:hover {
+  color: rgb(184, 159, 23);
+}
+
+/* Home Section */
+.home {
+  min-height: 60vh;
+}
+.home img {
+  width: 250px;
+  border-radius: 50%;
+  margin-right: 30px;
+}
+.home button a {
+  text-decoration: none;
+}
+.home_icons a {
+  text-decoration: none;
+}
+.home_icons i {
+  font-size: 30px;
+  color: black;
+}
+.home_icons div:hover {
+  background-image: linear-gradient(to bottom, rgb(190, 157, 157), yellow);
+  border-radius: 50%;
+  animation: rotate 3s infinite alternate;
+}
+
+/* Rotate keyframes */
+@keyframes rotate {
+  0% {
+    transform: rotate(30deg);
+  }
+  50% {
+    transform: rotate(-30deg);
+  }
+  100% {
+    transform: rotate(30deg);
+  }
+}
+
+.home_icons div {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+
+/* Icon base style */
+.home_icons i {
+  color: #000;
+  transition: color 0.4s ease;
+}
+
+/* GitHub hover */
+.home_icons div:nth-child(2):hover {
+  background: linear-gradient(45deg, #333, #555);
+}
+.home_icons div:nth-child(2):hover i {
+  color: #fff;
+}
+
+/* LinkedIn hover */
+.home_icons div:nth-child(1):hover {
+  background: linear-gradient(45deg, #0077b5, #00a0dc);
+}
+.home_icons div:nth-child(1):hover i {
+  color: #fff;
+}
+
+/* Rotate and scale animation on hover */
+#contact .social-icons div:hover {
+  transform: rotate(20deg) scale(1.1);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* About Section Container */
+.about_content {
+  display: flex;
+  justify-content: center;
+}
+
+.about_details {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Cards */
+.about_details .card {
+  flex: 1 1 250px; /* responsive width */
+  max-width: 300px;
+  min-height: 280px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  background-color: #fff;
+}
+
+.about_details .card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.about_details .card .icon {
+  width: 40px;
+  transition: transform 0.3s ease;
+}
+
+.about_details .card:hover .icon {
+  transform: scale(1.2);
+}
+
+/* Text */
+.details-container p {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin-top: 10px;
+}
+
+/* Responsive: stack cards vertically on smaller screens */
+@media (max-width: 992px) {
+  .about_details {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .about_details .card {
+    width: 90%;
+    max-width: none;
+    min-height: 250px;
+  }
+}
+
+/* Experience Section */
+#experience {
+  background: #f9f9f9;
+}
+
+.experience {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.experience-details {
+  flex: 1 1 60%;
+  opacity: 0;
+  transform: translateX(-60px);
+  transition: all 0.9s ease-in-out;
+  padding-right: 30px;
+}
+
+.experience-logo-container {
+  flex: 1 1 35%;
+  text-align: center;
+  opacity: 0;
+  transform: translateX(60px);
+  transition: all 0.9s ease-in-out;
+}
+
+.experience.show .experience-details {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.experience.show .experience-logo-container {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.experience-details h4 {
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+.experience-details h6 {
+  font-size: 1rem;
+  color: #6c757d;
+}
+
+.experience-details ul {
+  margin-top: 15px;
+  padding-left: 20px;
+  text-align: justify;
+}
+
+.experience-details ul li {
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.experience-logo {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: contain;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.experience-logo:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .experience {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .experience-details {
+    padding-right: 0;
+    transform: translateY(40px);
+  }
+
+  .experience-logo-container {
+    transform: translateY(-40px);
+    margin-bottom: 20px;
+  }
+
+  .experience.show .experience-details,
+  .experience.show .experience-logo-container {
+    transform: translateY(0);
+  }
+}
+
+.experience-details,
+.experience-logo-container {
+  will-change: transform, opacity;
+}
+
+/* Skills Section */
+#skills .skill-item {
+  align-items: center;
+  gap: 10px;
+}
+
+.skill-icon {
+  width: 40px;
+  height: 40px;
+}
+
+/* Progress bar setup */
+#skills .progress {
+  height: 22px;
+  background-color: #222;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.progress-bar {
+  height: 100%;
+  font-weight: bold;
+  color: #fff;
+  width: 0;
+}
+
+/* Animate when the section comes into view */
+.progress-bar.animate-skill.html-skill {
+  animation: fillHtml 2s forwards;
+}
+.progress-bar.animate-skill.css-skill {
+  animation: fillCss 2s forwards;
+  animation-delay: 0.4s;
+}
+.progress-bar.animate-skill.js-skill {
+  animation: fillJs 2s forwards;
+  animation-delay: 0.7s;
+}
+.progress-bar.animate-skill.bootstrap-skill {
+  animation: fillBootstrap 2s forwards;
+  animation-delay: 1s;
+}
+.progress-bar.animate-skill.react-skill {
+  animation: fillReact 2s forwards;
+  animation-delay: 1.3s;
+}
+.progress-bar.animate-skill.node-skill {
+  animation: fillNode 2s forwards;
+  animation-delay: 1.6s;
+}
+
+/* Keyframes for progress bars */
+@keyframes fillHtml {
+  from {
+    width: 0;
+  }
+  to {
+    width: 95%;
+  }
+}
+@keyframes fillCss {
+  from {
+    width: 0;
+  }
+  to {
+    width: 90%;
+  }
+}
+@keyframes fillJs {
+  from {
+    width: 0;
+  }
+  to {
+    width: 85%;
+  }
+}
+@keyframes fillBootstrap {
+  from {
+    width: 0;
+  }
+  to {
+    width: 80%;
+  }
+}
+@keyframes fillReact {
+  from {
+    width: 0;
+  }
+  to {
+    width: 75%;
+  }
+}
+@keyframes fillNode {
+  from {
+    width: 0;
+  }
+  to {
+    width: 70%;
+  }
+}
+
+/* Projects Animation */
+.project-box,
+.project-img {
+  transform: translateY(50px);
+  opacity: 0;
+  transition: all 0.8s ease-in-out;
+}
+
+.project-box.show {
+  transform: translateY(0);
+  opacity: 1;
+  transition-delay: 0.1s;
+}
+
+.project-img.show {
+  transform: translateY(0);
+  opacity: 1;
+  transition-delay: 0.3s;
+}
+
+/* Project images */
+.project-img img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-img img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Contact Section */
+#contact .form-control {
+  border-radius: 10px;
+  box-shadow: none;
+  border: 1px solid #ccc;
+}
+
+#contact .form-control:focus {
+  border-color: #17a2b8;
+  box-shadow: 0 0 5px rgba(23, 162, 184, 0.5);
+}
+
+#contact button {
+  border-radius: 25px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+#contact button:hover {
+  transform: translateY(-3px);
+  opacity: 0.9;
+}
+/* Container and icon box setup */
+#contact .social-icons div {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+
+/* Icon base style */
+#contact .social-icons i {
+  color: #000;
+  transition: color 0.4s ease;
+}
+
+/* GitHub hover */
+#contact .social-icons div:nth-child(1):hover {
+  background: linear-gradient(45deg, #333, #555);
+}
+#contact .social-icons div:nth-child(1):hover i {
+  color: #fff;
+}
+
+/* LinkedIn hover */
+#contact .social-icons div:nth-child(2):hover {
+  background: linear-gradient(45deg, #0077b5, #00a0dc);
+}
+#contact .social-icons div:nth-child(2):hover i {
+  color: #fff;
+}
+
+/* Twitter (X) hover */
+#contact .social-icons div:nth-child(3):hover {
+  background: linear-gradient(45deg, #000, #444);
+}
+#contact .social-icons div:nth-child(3):hover i {
+  color: #fff;
+}
+
+/* Instagram hover */
+#contact .social-icons div:nth-child(4):hover {
+  background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af, #515bd4);
+}
+#contact .social-icons div:nth-child(4):hover i {
+  color: #fff;
+}
+
+/* Rotate and scale animation on hover */
+#contact .social-icons div:hover {
+  transform: rotate(20deg) scale(1.1);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+footer a {
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+footer a:hover {
+  color: rgb(184, 159, 23);
+}
+
+footer .footer-icons i {
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+footer .footer-icons i:hover {
+  transform: scale(1.2);
+  color: rgb(184, 159, 23);
+}
+
+#backToTop {
+  position: fixed;
+  bottom: 40px;
+  right: 40px;
+  z-index: 99;
+  font-size: 24px;
+  background-color: #333;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.4s, transform 0.4s;
+}
+
+#backToTop:hover {
+  background-color: rgb(184, 159, 23);
+  transform: scale(1.1);
+}
+
+/* Show the button */
+#backToTop.show {
+  opacity: 1;
+}
+
+/* Responsive Tweaks */
+@media (max-width: 768px) {
+  .home {
+    flex-direction: column;
+  }
+  .about_content {
+    flex-direction: column;
+  }
+}

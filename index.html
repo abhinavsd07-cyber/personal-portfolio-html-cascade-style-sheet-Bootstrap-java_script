@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+
+    <!-- Favicon -->
+    <link
+      rel="shortcut icon"
+      href="https://cdn-icons-png.flaticon.com/512/7867/7867852.png"
+      type="image/x-icon"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="mediaqueries.css" />
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+
+    <!-- Animate.css -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container">
+          <a class="navbar-brand fs-4" href="#">Abhinav S D</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link" href="#about">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#experience">Experience</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#skills">Skills</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#projects">Projects</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#Contact">Contact</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section
+      class="home container d-flex flex-column flex-md-row justify-content-center align-items-center gap-4 text-center text-md-start"
+      id="home"
+    >
+      <img src="1758963548211~2.jpg" alt="Profile Image" />
+      <div class="home_details">
+        <p class="fs-5 animate__animated animate__slideInDown">Hello I'm</p>
+        <h1 class="fs-1 mb-2 animate__animated animate__zoomIn">Abhinav S D</h1>
+        <h3 class="fs-3 text-secondary animate__animated animate__flipInX">
+          MERN Stack Developer
+        </h3>
+        <div class="mt-3">
+          <button class="btn btn-dark me-2">
+            <a href="Resume 2025 - Copy.pdf" class="text-light"
+              >Download CV</a
+            >
+          </button>
+          <button class="btn btn-light">
+            <a href="#Contact" class="text-dark">Contact Info</a>
+          </button>
+        </div>
+        <div
+          class="home_icons d-flex justify-content-center justify-content-md-start mt-3 gap-0"
+        >
+          <div class="icon-linkedin p-2">
+            <a
+              href="https://www.linkedin.com/in/abhinav-s-d-83b898258/"
+              target="_blank"
+              ><i class="fa-brands fa-linkedin"></i
+            ></a>
+          </div>
+          <div class="icon-github p-2">
+            <a href="https://github.com/abhinavsd07-cyber" target="_blank"
+              ><i class="fa-brands fa-github"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about container text-center py-5" id="about">
+      <p class="fs-5">Get To Know More</p>
+      <h2>About Me</h2>
+
+      <div class="about_content mt-5">
+        <div class="about_details">
+          <!-- Experience Card -->
+          <div class="card rounded-5">
+            <div
+              class="card-body d-flex justify-content-center align-items-center"
+            >
+              <div class="details-container text-center">
+                <img
+                  src="https://cdn-icons-png.flaticon.com/512/71/71200.png"
+                  alt="Experience icon"
+                  class="icon mb-2"
+                />
+                <h3 class="fs-5">Experience</h3>
+                <p>
+                  Internship Trainee, Full Stack Developer Luminar Technolab,
+                  Trivandrum
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Education Card -->
+          <div class="card rounded-5">
+            <div
+              class="card-body d-flex justify-content-center align-items-center"
+            >
+              <div class="details-container text-center">
+                <img
+                  src="https://tangerine-hummingbird-1479b6.netlify.app/assets/education.png"
+                  alt="Education icon"
+                  class="icon mb-2"
+                />
+                <h3 class="fs-5">Education</h3>
+                <p>M.C.A<br />BSc Mathematics</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Achievements Card -->
+          <div class="card rounded-5">
+            <div
+              class="card-body d-flex justify-content-center align-items-center"
+            >
+              <div class="details-container text-center">
+                <img
+                  src="https://static.thenounproject.com/png/5063351-200.png"
+                  alt="Achievements icon"
+                  class="icon mb-2"
+                />
+                <h3 class="fs-5">Achievements</h3>
+                <p>
+                  Submitted research paper on Smart Voting System to IJARSCT for
+                  publication.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="text-center mb-5">Experience</h2>
+        <div class="row align-items-center justify-content-left experience">
+          <!-- Job Details -->
+          <div class="col-md-8 experience-details">
+            <h4 class="text-dark">Frontend Developer Intern</h4>
+            <h6 class="text-muted">Luminar Technolab | Jul 2025 – Present</h6>
+            <ul class="mt-3">
+              <li>
+                Developed and maintained full-stack web applications using
+                MongoDB, Express.js, React.js, and Node.js.
+              </li>
+              <li>
+                Designed responsive, user-friendly interfaces with HTML5, CSS3,
+                JavaScript (ES6+), and React.
+              </li>
+              <li>
+                Built secure RESTful APIs with Node.js & Express, integrating
+                third-party services and databases.
+              </li>
+              <li>
+                Managed MongoDB database operations, including schema design,
+                data modeling, and query optimization.
+              </li>
+              <li>
+                Technologies: MongoDB, Express.js, React.js, Node.js, HTML5,
+                CSS3, JavaScript, Git, REST API, Bootstrap, Postman, Agile
+                Methodologies.
+              </li>
+            </ul>
+          </div>
+
+          <!-- Company Logo -->
+          <div class="col-md-4 text-center experience-logo-container">
+            <img
+              src="https://media.licdn.com/dms/image/v2/C560BAQFtpWsWBSMQOA/company-logo_200_200/company-logo_200_200/0/1680082292420/luminartechnolab_logo?e=2147483647&v=beta&t=KygPEPdi8KZFemXhzsm2DmpqpOeUfBUQWYVRnIdfr7g"
+              alt="Luminar Technolab"
+              class="experience-logo"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <!-- Skills Section -->
+    <section id="skills" class="py-5">
+      <div class="container">
+        <h2 class="text-center mb-4">Skills</h2>
+        <div class="row">
+          <div class="col-md-6">
+            <!-- HTML -->
+            <div class="skill-item mb-3 d-flex align-items-center gap-2">
+              <img
+                src="https://cdn-icons-png.flaticon.com/512/732/732212.png"
+                alt="HTML Logo"
+                class="skill-icon"
+              />
+              <h5 class="mb-0">HTML</h5>
+              <div class="progress flex-grow-1 ms-2">
+                <div
+                  class="progress-bar bg-success html-skill"
+                  role="progressbar"
+                  aria-valuenow="95"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                >
+                  95%
+                </div>
+              </div>
+            </div>
+
+            <!-- CSS -->
+            <div class="skill-item mb-3 d-flex align-items-center gap-2">
+              <img
+                src="https://cdn-icons-png.flaticon.com/512/732/732190.png"
+                alt="CSS Logo"
+                class="skill-icon"
+              />
+              <h5 class="mb-0">CSS</h5>
+              <div class="progress flex-grow-1 ms-2">
+                <div
+                  class="progress-bar bg-info css-skill"
+                  role="progressbar"
+                  aria-valuenow="90"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                >
+                  90%
+                </div>
+              </div>
+            </div>
+
+            <!-- JavaScript -->
+            <div class="skill-item mb-3 d-flex align-items-center gap-2">
+              <img
+                src="https://cdn-icons-png.flaticon.com/512/5968/5968292.png"
+                alt="JS Logo"
+                class="skill-icon"
+              />
+              <h5 class="mb-0">JavaScript</h5>
+              <div class="progress flex-grow-1 ms-2">
+                <div
+                  class="progress-bar bg-warning js-skill"
+                  role="progressbar"
+                  aria-valuenow="85"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                >
+                  85%
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <!-- Bootstrap -->
+            <div class="skill-item mb-3 d-flex align-items-center gap-2">
+              <img
+                src="https://cdn-icons-png.flaticon.com/512/5968/5968672.png"
+                alt="Bootstrap Logo"
+                class="skill-icon"
+              />
+              <h5 class="mb-0">Bootstrap</h5>
+              <div class="progress flex-grow-1 ms-2">
+                <div
+                  class="progress-bar bg-primary bootstrap-skill"
+                  role="progressbar"
+                  aria-valuenow="80"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                >
+                  80%
+                </div>
+              </div>
+            </div>
+
+            <!-- React -->
+            <div class="skill-item mb-3 d-flex align-items-center gap-2">
+              <img
+                src="https://cdn-icons-png.flaticon.com/512/919/919851.png"
+                alt="React Logo"
+                class="skill-icon"
+              />
+              <h5 class="mb-0">React</h5>
+              <div class="progress flex-grow-1 ms-2">
+                <div
+                  class="progress-bar bg-danger react-skill"
+                  role="progressbar"
+                  aria-valuenow="75"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                >
+                  75%
+                </div>
+              </div>
+            </div>
+
+            <!-- Node.js -->
+            <div class="skill-item mb-3 d-flex align-items-center gap-2">
+              <img
+                src="https://cdn-icons-png.flaticon.com/512/919/919825.png"
+                alt="Node.js Logo"
+                class="skill-icon"
+              />
+              <h5 class="mb-0">Node.js</h5>
+              <div class="progress flex-grow-1 ms-2">
+                <div
+                  class="progress-bar bg-secondary node-skill"
+                  role="progressbar"
+                  aria-valuenow="70"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                >
+                  70%
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <!-- Projects Section -->
+<section id="projects" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-5">Recent Works</h2>
+
+    <!-- Project 1 -->
+    <div class="row align-items-center mb-5 project">
+      <div class="col-md-6">
+        <div class="project-box">
+          <h3 class="text-dark">Netflix Clone</h3>
+          <p>
+            A responsive front-end project built with HTML, CSS, and Bootstrap,
+            replicating Netflix’s UI with cards, carousels, and a modern
+            streaming-style layout.
+          </p>
+          <div class="project-buttons mt-3">
+            <a
+              href="https://github.com/abhinavsd07-cyber/Netflix_clone-html-css-Bootstrap.git"
+              target="_blank"
+              class="btn btn-dark me-2"
+              >GitHub</a
+            >
+            <a
+              href="https://netflix-clone-html-css-bootstrap.vercel.app/"
+              target="_blank"
+              class="btn btn-light text-success"
+              >Live Demo</a
+            >
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="project-img">
+          <img
+            src="Screenshot 2025-10-05 212919.png"
+            alt="Netflix Clone Preview"
+            class="img-fluid rounded-4 shadow"
+          />
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="row align-items-center mb-5 project flex-row-reverse">
+      <div class="col-md-6">
+        <div class="project-box">
+          <h3 class="text-dark">Neon Game</h3>
+          <p>
+            A fun mini-game designed with HTML, CSS, and JavaScript,
+            featuring glowing neon effects and smooth animations.
+          </p>
+          <div class="project-buttons mt-3">
+            <a
+              href="https://github.com/abhinavsd07-cyber/Neon_game-html-css-animation.git"
+              target="_blank"
+              class="btn btn-dark me-2"
+              >GitHub</a
+            >
+            <a
+              href="https://abhinavsd07-cyber.github.io/Neon_game-html-css-animation/"
+              target="_blank"
+              class="btn btn-light text-success"
+              >Live Demo</a
+            >
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="project-img">
+          <img
+            src="Screenshot 2025-10-05 212954.png"
+            alt="Neon Game Preview"
+            class="img-fluid rounded-4 shadow"
+          />
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 3 -->
+    <div class="row align-items-center mb-5 project">
+      <div class="col-md-6">
+        <div class="project-box">
+          <h3 class="text-dark">Power Shop Website</h3>
+          <p>
+            An e-commerce styled responsive website built with Bootstrap,
+            featuring product cards, search bar, and shopping cart layout.
+          </p>
+          <div class="project-buttons mt-3">
+            <a
+              href="https://github.com/abhinavsd07-cyber/Burger-shop-html-css.git"
+              target="_blank"
+              class="btn btn-dark me-2"
+              >GitHub</a
+            >
+            <a
+              href="https://abhinavsd07-cyber.github.io/Burger-shop-html-css/"
+              target="_blank"
+              class="btn btn-light text-success"
+              >Live Demo</a
+            >
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="project-img">
+          <img
+            src="Screenshot 2025-10-05 213050.png"
+            alt="Power Shop Preview"
+            class="img-fluid rounded-4 shadow"
+          />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <!-- Contact Section -->
+    <section
+      id="Contact"
+      class="py-5"
+      style="background-color: rgb(236, 216, 179)"
+    >
+      <div class="container">
+        <h2 class="text-center mb-5">Get in Touch</h2>
+        <div class="row">
+          <!-- Contact Info -->
+          <div class="col-md-5 mb-4">
+            <h4 class="mb-3">Contact Information</h4>
+            <p>
+              <i class="bi bi-envelope-fill text-dark me-2"></i>
+              abhinavsd07@gmail.com
+            </p>
+            <p>
+              <i class="bi bi-phone-fill text-dark me-2"></i> +91 8301952285
+            </p>
+            <p>
+              <i class="bi bi-geo-alt-fill text-dark me-2"></i> Trivandrum,
+              Kerala, India
+            </p>
+            <!-- Contact Section -->
+            <section id="contact" class="mt-5">
+              <div
+                class="social-icons d-flex justify-content-start align-items-center gap-3"
+              >
+                <div>
+                  <a
+                    href="https://github.com/abhinavsd07-cyber"
+                    target="_blank"
+                  >
+                    <i class="bi bi-github fs-3"></i>
+                  </a>
+                </div>
+                <div>
+                  <a
+                    href="https://www.linkedin.com/in/abhinavsd07"
+                    target="_blank"
+                  >
+                    <i class="bi bi-linkedin fs-3"></i>
+                  </a>
+                </div>
+                <div>
+                  <a href="https://twitter.com/@abhinav1887858" target="_blank">
+                    <i class="fa-brands fa-x-twitter fs-3"></i>
+                  </a>
+                </div>
+                <div>
+                  <a
+                    href="https://www.instagram.com/mr__abhiz/"
+                    target="_blank"
+                  >
+                    <i class="fa-brands fa-instagram fs-3"></i>
+                  </a>
+                </div>
+              </div>
+            </section>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="col-md-7">
+            <form>
+              <div class="mb-3">
+                <label for="name" class="form-label">Full Name</label>
+                <input
+                  type="text"
+                  class="form-control"
+                  id="name"
+                  placeholder="Enter your name"
+                  required
+                />
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Email Address</label>
+                <input
+                  type="email"
+                  class="form-control"
+                  id="email"
+                  placeholder="Enter your email"
+                  required
+                />
+              </div>
+              <div class="mb-3">
+                <label for="message" class="form-label">Message</label>
+                <textarea
+                  class="form-control"
+                  id="message"
+                  rows="4"
+                  placeholder="Write your message..."
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-dark px-4">
+                Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="bg-dark text-light py-4">
+      <div class="container text-center">
+        <p class="mb-2">&copy; 2025 Abhinav S D. All Rights Reserved.</p>
+        <div class="footer-links mb-2">
+          <a href="#home" class="text-light mx-2">Home</a> |
+          <a href="#about" class="text-light mx-2">About</a> |
+          <a href="#experience" class="text-light mx-2">Experience</a> |
+          <a href="#skills" class="text-light mx-2">Skills</a> |
+          <a href="#projects" class="text-light mx-2">Projects</a> |
+          <a href="#Contact" class="text-light mx-2">Contact</a>
+        </div>
+        <div class="footer-icons mt-2">
+          <a
+            href="https://github.com/abhinavsd07-cyber"
+            target="_blank"
+            class="text-light mx-2"
+          >
+            <i class="fa-brands fa-github fs-4"></i>
+          </a>
+          <a
+            href="https://www.linkedin.com/in/abhinavsd07"
+            target="_blank"
+            class="text-light mx-2"
+          >
+            <i class="fa-brands fa-linkedin fs-4"></i>
+          </a>
+          <a
+            href="https://twitter.com/@abhinav1887858"
+            target="_blank"
+            class="text-light mx-2"
+          >
+            <i class="fa-brands fa-x-twitter fs-4"></i>
+          </a>
+          <a
+            href="https://www.instagram.com/mr__abhiz/"
+            target="_blank"
+            class="text-light mx-2"
+          >
+            <i class="fa-brands fa-instagram fs-4"></i>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" title="Go to top">&#8679;</button>
+
+    <!-- JS Section -->
+    <script>
+      // ---------- Reveal Projects on Scroll ----------
+      const projects = document.querySelectorAll(".project");
+
+      const revealProjects = () => {
+        const windowHeight = window.innerHeight;
+
+        projects.forEach((project) => {
+          const projectBox = project.querySelector(".project-box");
+          const projectMedia = project.querySelector(".project-img");
+
+          if (
+            project.getBoundingClientRect().top < windowHeight - 100 &&
+            !projectBox.classList.contains("show")
+          ) {
+            projectBox.classList.add("show");
+            projectMedia.classList.add("show");
+          }
+        });
+      };
+
+      window.addEventListener("scroll", revealProjects);
+      window.addEventListener("load", revealProjects);
+
+      // ---------- Autoplay Project Videos ----------
+      
+
+      // ---------- Experience Section Animation ----------
+      const experienceSection = document.querySelector(".experience");
+
+      const experienceObserver = new IntersectionObserver(
+        (entries, observer) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("show");
+              observer.unobserve(entry.target); // Stop observing once shown
+            }
+          });
+        },
+        { threshold: 0.3 }
+      );
+
+      experienceObserver.observe(experienceSection);
+
+      // ---------- Skills Animation on Scroll ----------
+      // Skills Section Animation on Scroll
+      const skillsSection = document.getElementById("skills");
+      const skillBars = document.querySelectorAll(".progress-bar");
+
+      const skillObserver = new IntersectionObserver(
+        (entries, observer) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              skillBars.forEach((bar) => bar.classList.add("animate-skill"));
+              observer.unobserve(entry.target); // Trigger once
+            }
+          });
+        },
+        { threshold: 0.5 } // Trigger when 50% visible
+      );
+
+      skillObserver.observe(skillsSection);
+
+      // Back to Top Button
+      const backToTopBtn = document.getElementById("backToTop");
+
+      window.addEventListener("scroll", () => {
+        if (window.scrollY > 300) {
+          backToTopBtn.classList.add("show");
+        } else {
+          backToTopBtn.classList.remove("show");
+        }
+      });
+
+      backToTopBtn.addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    </script>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
